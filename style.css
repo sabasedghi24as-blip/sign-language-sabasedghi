@@ -1,0 +1,970 @@
+
+/* ==========================
+   تنظیمات کلی سایت
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    direction: rtl;
+    background-color: #F5EBDD;
+    color: #30372B;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* ==========================
+   سربرگ سایت
+========================== */
+
+.header {
+    background-color: #FFF9F0;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #777B45;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #D97936;
+}
+
+
+/* ==========================
+   بخش معرفی اصلی
+========================== */
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(
+        135deg,
+        #777B45,
+        #525C36
+    );
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+    border-radius: 0 0 50px 50px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-label {
+    display: inline-block;
+    background-color: #D97936;
+    padding: 5px 18px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #F5EBDD;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #D97936;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #B85E28;
+    transform: translateY(-3px);
+}
+
+
+/* ==========================
+   بخش جست‌وجو
+========================== */
+
+.search-section {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.search-section h2,
+.sections h2,
+.categories h2 {
+    font-size: 28px;
+    color: #525C36;
+    margin-bottom: 10px;
+}
+
+.search-section p,
+.section-description {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 15px;
+    background: transparent;
+}
+
+.search-box button {
+    background-color: #777B45;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #525C36;
+}
+
+.search-results {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+    text-align: right;
+}
+
+.search-result {
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid #E8DFC9;
+    transition: 0.3s;
+}
+
+.search-result:hover {
+    border-color: #D97936;
+    transform: translateY(-2px);
+}
+
+.search-result h3 {
+    color: #777B45;
+    margin-bottom: 5px;
+}
+
+
+/* ==========================
+   کارت های انتخابی
+========================== */
+
+.sections {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.section-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.section-card {
+    background-color: #FFF9F0;
+    padding: 35px 25px;
+    border-radius: 20px;
+    border: 1px solid #E8DFC9;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.section-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.section-card h3 {
+    color: #777B45;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.section-card p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.section-card span {
+    color: #D97936;
+    font-weight: bold;
+}
+
+
+/* ==========================
+   دسته بندی ها
+========================== */
+
+.categories {
+    padding: 20px 8%;
+    text-align: center;
+}
+
+.category-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 15px;
+}
+
+.category-cards a {
+    background-color: #FFF9F0;
+    border: 1px solid #E8DFC9;
+    padding: 22px 10px;
+    border-radius: 15px;
+    color: #525C36;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.category-cards a:hover {
+    background-color: #777B45;
+    color: white;
+    transform: translateY(-4px);
+}
+
+
+/* ==========================
+   پایین صفحه
+========================== */
+
+.footer {
+    background-color: #30372B;
+    color: #F5EBDD;
+    padding: 25px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+/* ==========================
+   نمایش در موبایل
+========================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar {
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .category-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-section {
+        padding: 25px 15px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+}
+
+/* بخش تصاویر و فیلم آموزشی */
+.lesson-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 12px auto;
+}
+
+.lesson-images img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+    background-color: #FFF9F0;
+    border: 2px solid #777B45;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+/* اندازه فیلم آموزشی */
+.lesson-video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.lesson-video video {
+    width: 100%;
+    max-width: 320px;
+    height: 220px;
+    object-fit: contain;
+    background-color: #30372B;
+    border: 2px solid #777B45;
+    border-radius: 14px;
+}
+
+/* نمایش مناسب در موبایل */
+@media (max-width: 600px) {
+    .lesson-images img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .lesson-video video {
+        max-width: 100%;
+        height: 200px;
+    }
+}
+/* طراحی جدید و جذاب صفحه آموزش */
+
+.learn-page {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.learn-page h1 {
+    color: #525C36;
+    font-size: 34px;
+    font-weight: 200;
+    margin-bottom: 30px;
+}
+
+.learn-page > p {
+    color: #777;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+/* چیدمان کارت‌ها */
+#wordList.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 15px;
+}
+
+/* ظاهر کارت‌ها */
+#wordList .category-card,
+#wordList .word-card {
+    position: relative;
+    min-height: 145px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #FFF9F0, #F0E7D5);
+    color: #525C36;
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(48, 55, 43, 0.10);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+/* نوار رنگی بالای کارت */
+#wordList .category-card::before,
+#wordList .word-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 7px;
+    background: #D97936;
+}
+
+/* کارت‌های یکی در میان */
+#wordList .category-card:nth-child(even),
+#wordList .word-card:nth-child(even) {
+    background: linear-gradient(135deg, #E9EBD9, #F5EBDD);
+}
+
+#wordList .category-card:nth-child(even)::before,
+#wordList .word-card:nth-child(even)::before {
+    background: #777B45;
+}
+
+/* افکت حرکت */
+#wordList .category-card:hover,
+#wordList .word-card:hover {
+    transform: translateY(-9px) scale(1.02);
+    background: #777B45;
+    color: white;
+    box-shadow: 0 15px 28px rgba(48, 55, 43, 0.18);
+}
+
+/* دکمه بازگشت */
+.learn-page > a {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 35px;
+    border-radius: 30px;
+    background: #D97936;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border: 2px solid #D97936;
+    transition: 0.3s;
+}
+
+.learn-page > a:hover {
+    background: #525C36;
+    border-color: #525C36;
+    transform: scale(1.05);
+}
+
+/* نمایش در موبایل */
+@media (max-width: 768px) {
+    #wordList.categories {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    #wordList .category-card,
+    #wordList .word-card {
+        min-height: 120px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    #wordList.categories {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* طراحی صفحه آزمون */
+
+.quiz-page {
+    max-width: 1000px;
+    min-height: 75vh;
+    margin: 35px auto;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.quiz-page h1 {
+    color: #59633A;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.quiz-page > p {
+    color: #777;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* کادر اصلی آزمون */
+.quiz-box {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #FFF9F0, #F0E7D5);
+    border: 2px solid #777B45;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(48,55,43,0.12);
+}
+
+/* شماره سوال */
+#questionNumber {
+    display: inline-block;
+    background: #777B45;
+    color: white;
+    padding: 8px 22px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* تصویر سوال */
+.quiz-image img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    background: white;
+    padding: 10px;
+    border: 2px solid #777B45;
+    border-radius: 18px;
+    margin: 15px auto;
+}
+
+/* گزینه های پاسخ */
+.quiz-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.quiz-options button {
+    background: #777B45;
+    color: white;
+    border: 2px solid #777B45;
+    border-radius: 14px;
+    padding: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz-options button:hover:not(:disabled) {
+    background: #D97936;
+    border-color: #D97936;
+    transform: translateY(-4px);
+}
+
+.quiz-options button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* نتیجه پاسخ */
+#quizResult {
+    color: #59633A;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* امتیاز */
+#quizScore {
+    background: #E8EBD8;
+    color: #525C36;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* دکمه سوال بعدی و شروع دوباره */
+#nextQuestion,
+#restartQuiz {
+    background: #D97936;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 35px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 12px;
+    transition: 0.3s;
+}
+
+#nextQuestion:hover,
+#restartQuiz:hover {
+    background: #59633A;
+    transform: scale(1.05);
+}
+
+/* موبایل */
+@media (max-width: 600px) {
+    .quiz-box {
+        padding: 18px;
+    }
+
+    .quiz-page h1 {
+        font-size: 25px;
+    }
+
+    .quiz-image img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .quiz-options {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* دکمه‌های قبلی و بعدی */
+.lesson-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.small-button {
+     display: inline-block;
+    padding: 9px 18px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e8b6c8;
+    color: #493344;
+    text-decoration: none;
+    cursor: pointer;
+    width: auto;
+    min-width: 100px;
+    
+}
+
+.small-button:hover {
+     background-color: #d99bb3;
+}
+
+.small-button:disabled {
+    background-color: #f3e1e8;
+    color: #a58c98;
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+.back-to-list {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* اندازه مناسب موبایل */
+@media (max-width: 600px) {
+    .small-button {
+        padding: 8px 14px;
+        font-size: 20px;
+        min-width: 90px;
+    }
+
+    .lesson-navigation {
+        gap: 8px;
+    }
+}
+/* مرتب کردن متن و تصاویر صفحه آموزش */
+.lesson-page {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 20px;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.lesson-page h1,
+.lesson-page p {
+    grid-column: 1;
+    text-align: right;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+.lesson-images {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.lesson-images img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.lesson-video,
+.lesson-navigation,
+.back-to-list {
+    grid-column: 1 / -1;
+}
+.lesson-images {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.lesson-images img {
+    width: 30%;
+    max-width: 220px;
+    min-width: 0;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    flex-shrink: 1;
+}
+
+@media (max-width: 600px) {
+    .lesson-images {
+        flex-wrap: nowrap;
+        gap: 6px;
+    }
+
+    .lesson-images img {
+        width: 32%;
+        max-width: 120px;
+    }
+}
+/* بزرگ‌تر کردن ویدئوهای آموزش */
+.lesson-video {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.lesson-video video {
+    width: 40%;
+    max-width: 420px;
+    height: auto;
+    max-height: 600px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* اندازه ویدئو در موبایل */
+@media (max-width: 600px) {
+    .lesson-video video {
+        width: 95%;
+        max-width: 380px;
+    }
+}
+
+/* ==========================
+   طراحی جدید صفحه نمایش کلمات
+========================== */
+
+.lesson-page {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 75vh;
+    margin: 30px auto;
+    padding: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    text-align: center;
+}
+
+/* عنوان کلمه */
+.lesson-page h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 36px;
+    color: #30372B;
+    margin-bottom: 15px;
+}
+
+/* توضیحات زیر عنوان */
+.lesson-page p {
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* قرارگیری تصاویر در وسط */
+.lesson-images {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 10px auto 20px;
+    overflow: visible;
+}
+
+/* اندازه تصاویر */
+.lesson-images img {
+    width: 300px;
+    height: 300px;
+    max-width: 90%;
+    object-fit: contain;
+    background-color: #FFF9F0;
+    border: 2px solid #777B45;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+/* ویدئوی آموزشی */
+.lesson-video {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 15px auto;
+}
+
+.lesson-video video {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+/* دکمه قبلی و بعدی */
+.lesson-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+/* ظاهر دکمه‌ها */
+.lesson-page .small-button {
+    padding: 9px 18px;
+    font-size: 14px;
+    min-width: 100px;
+    border-radius: 10px;
+}
+
+/* دکمه بازگشت */
+.back-to-list {
+    text-align: center;
+    margin: 15px auto 20px;
+}
+
+/* تنظیم موبایل */
+@media (max-width: 600px) {
+
+    .lesson-page {
+        padding: 20px 12px;
+    }
+
+    .lesson-page h1 {
+        font-size: 28px;
+    }
+
+    .lesson-page p {
+        font-size: 15px;
+    }
+
+    .lesson-images img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .lesson-navigation {
+        gap: 8px;
+    }
+
+    .lesson-page .small-button {
+        font-size: 13px;
+        padding: 8px 12px;
+        min-width: 90px;
+    }
+}

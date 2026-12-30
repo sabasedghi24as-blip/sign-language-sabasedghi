@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>دنیای زبان اشاره</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- سربرگ سایت -->
+    <header class="header">
+
+        <div class="logo">
+            دنیای اشاره
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html" class="active">صفحه اصلی</a>
+            <a href="learn.html">آموزش</a>
+        </nav>
+
+    </header>
+
+
+    <!-- بخش اصلی صفحه -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    یادگیری برای همه
+                </span>
+
+                <h1>
+                     زبان اشاره ایرانی
+                </h1>
+
+                <p>
+                    با یادگیری زبان اشاره، راه تازه‌ای برای ارتباط،
+                    درک و دوستی با دیگران بسازیم.
+                </p>
+
+                <a href="learn.html" class="main-button">
+                    شروع آموزش
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- جست‌وجوی کلمات -->
+        <section class="search-section">
+
+            <h2>جست‌وجوی زبان اشاره</h2>
+
+            <p>
+                کلمه موردنظر خود را جست‌وجو کنید.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="مثلاً سلام، مادر، خوشحال..."
+                    oninput="searchWord()"
+                >
+
+                <button type="button" onclick="searchWord()">
+                    جست‌وجو
+                </button>
+
+            </div>
+
+            <div id="searchResults" class="search-results"></div>
+
+        </section>
+
+
+        <!-- بخش های انتخابی -->
+        <section class="sections">
+
+            <h2>از کجا شروع کنیم؟</h2>
+
+            <p class="section-description">
+                یکی از بخش‌های زیر را انتخاب کنید.
+            </p>
+
+            <div class="section-cards">
+
+                <a href="learn.html" class="section-card">
+
+                    <div class="card-icon">🤟</div>
+
+                    <h3>آموزش زبان اشاره</h3>
+
+                    <p>
+                        یادگیری کلمات و حرکات زبان اشاره
+                        همراه با تصویر و فیلم
+                    </p>
+
+                    <span>مشاهده آموزش ←</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- معرفی دسته بندی ها -->
+        <section class="categories">
+
+            <h2>دسته‌بندی آموزش‌ها</h2>
+
+            <div class="category-cards">
+
+                <a href="learn.html?category=احوالپرسی">
+                    سلام و احوالپرسی
+                </a>
+
+                <a href="learn.html?category=احساسات">
+                    احساسات
+                </a>
+
+                <a href="learn.html?category=هجی با دست">
+                     هجی با دست
+                </a>
+
+                <a href="learn.html?category=خانواده">
+                    خانواده
+                </a>
+
+                <a href="learn.html?category=اعداد">
+                    اعداد
+                </a>
+
+                <a href="learn.html?category=ایام روز">
+                    ایام روز
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- پایین صفحه -->
+    <footer class="footer">
+
+        <p>
+            زبان اشاره ایرانی | یادگیری زبان اشاره برای همه
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
